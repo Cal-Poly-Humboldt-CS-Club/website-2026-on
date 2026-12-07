@@ -59,10 +59,13 @@ export default function AttributionPage() {
         <section className={styles.section}>
           <h2>Website Maintenance</h2>
           <p>
-            This website is maintained by Andrew and other officers.
+            This website is maintained by Andrew Gallimore, Enrique Lopez and other officers.
           </p>
           <p>
             For direct website questions, email <a href="mailto:aeg108@humboldt.edu">aeg108@humboldt.edu</a>.
+          </p>
+          <p>
+            For direct website questions, email <a href="mailto:el259@humboldt.edu">el259@humboldt.edu</a>.
           </p>
           <p>
             For general club questions, email <a href="mailto:compsci@humboldt.edu">compsci@humboldt.edu</a>.

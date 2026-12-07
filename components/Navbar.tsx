@@ -69,12 +69,16 @@ const Navbar: React.FC = () => {
         {/* Logo */}
         <div className={style.logo}>
           <Link href="/">
-            <Image
-              src="/logo.png"
-              alt="Logo"
-              width={50}
-              height={50}
-            />
+            <div className={style.logoCircle}>
+              <Image
+                src="/logo.png"
+                alt="Logo"
+                width={256}
+                height={256}
+                quality={100}
+                priority
+              />
+            </div>
           </Link>
         </div>
 

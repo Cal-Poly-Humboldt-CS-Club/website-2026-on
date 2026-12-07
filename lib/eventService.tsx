@@ -110,6 +110,18 @@ export const getEvents = (query: string = '', page: number = 1, limit: number = 
   // Filterint out unlisted events
   filteredEvents = filteredEvents.filter(event => !event.unlisted);
 
+  // Sorting by newest
+  filteredEvents.sort((a, b) => {
+    const dateA = new Date(a.date);
+    const dateB = new Date(b.date);
+
+    // Invalid dates go to the end
+    if (isNaN(dateA.getTime())) return 1;
+    if (isNaN(dateB.getTime())) return -1;
+
+    return dateB.getTime() - dateA.getTime(); 
+  });
+
   // Changing event format to EventCardData
   const eventCards = filteredEvents.map(transformToEventCardData);
 
